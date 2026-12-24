@@ -1,7 +1,7 @@
 import React from "react";
 
 export default function validateEmail(email: string): boolean {
-  if (typeof email !== string) {
+  if (typeof email !== "string") {
     return false
   }
   const parts = email.split("@");
